@@ -99,11 +99,14 @@ button,input{font:inherit;color:inherit}
 .sizetag span{display:block;margin-top:6px;font-size:12px;color:#5d5a54}
 .kr{margin:14px 0 0;font-size:17px;font-weight:600}
 .lede{max-width:30em;margin:6px 0 0;font-size:17px;text-wrap:pretty}
-.out{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin:16px 0 0}
-.out a{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration-color:var(--pen);text-decoration-thickness:2px;text-underline-offset:5px}
+.out{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin:18px 0 0}
+.out a{display:inline-flex;align-items:center;gap:11px;font-weight:600;text-decoration-color:var(--pen);text-decoration-thickness:2px;text-underline-offset:5px}
 .out a:hover{color:var(--pen)}
-.doodle{flex:none;width:28px;height:24px;overflow:visible}
-.doodle path,.doodle circle,.doodle rect{fill:none;stroke:var(--pen);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+/* 배너와 같은 스티커: 인스타그램은 카메라, 유튜브는 슬레이트 */
+.mini{flex:none;display:block;line-height:0;transform:rotate(var(--r,-6deg));transition:transform .28s cubic-bezier(.3,1.7,.5,1);
+  filter:drop-shadow(2px 0 0 var(--sticker)) drop-shadow(-2px 0 0 var(--sticker)) drop-shadow(0 2px 0 var(--sticker)) drop-shadow(0 -2px 0 var(--sticker)) drop-shadow(1.5px 1.5px 0 var(--sticker)) drop-shadow(-1.5px -1.5px 0 var(--sticker)) drop-shadow(1.5px -1.5px 0 var(--sticker)) drop-shadow(-1.5px 1.5px 0 var(--sticker)) drop-shadow(2px 4px 3px var(--cast))}
+.mini svg{display:block;overflow:visible}
+.out a:hover .mini,.out a:focus-visible .mini{transform:rotate(calc(var(--r,-6deg)*-.5)) translateY(-3px) scale(1.07)}
 .sample{margin:22px 0 0;font-size:14px;line-height:1.55;max-width:34em}
 .sample mark{background:linear-gradient(transparent 12%,var(--mark) 12% 92%,transparent 92%);color:inherit;padding:0 3px}
 </style>
@@ -117,8 +120,8 @@ button,input{font:inherit;color:inherit}
   <p class="kr">김준지 옷 기록</p>
   <p class="lede">영상에 나온 옷과 신발을 여기 모아 둡니다. 어느 브랜드인지, 얼마였는지, 어디서 파는지 한 장씩 적어요.</p>
   <p class="out">
-    <a href="https://www.instagram.com/kimujunji"><svg class="doodle jit" viewBox="0 0 28 24" aria-hidden="true"><path d="M3 9c0-1.5 1-2.4 2.5-2.4h3.3l1.7-2.8h6.6l1.7 2.8h3.7C24 6.600 25 7.500 25 9v9.600c0 1.500-1 2.400-2.500 2.400h-17C4 21 3 20.100 3 18.600Z"/><circle cx="14" cy="13.600" r="4.300"/><path d="M21 10.200h.800"/></svg>인스타그램</a>
-    <a href="https://www.youtube.com/@kimujunji"><svg class="doodle jit" viewBox="0 0 28 24" aria-hidden="true"><rect x="3.500" y="10.200" width="21" height="11" rx="1.600"/><path d="M3.600 10 23.800 5.300l.800 3.300-21 1.600ZM8.300 9l2.300-3.300M13.500 8.300l2.300-3.300M18.700 7.500l2.300-3.300"/></svg>유튜브</a>
+    <a href="https://www.instagram.com/kimujunji"><span class="mini" style="--r:-6deg"><svg class="jit" viewBox="28 50 184 150" width="49" height="40" aria-hidden="true"><path stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="#ebe7da" d="M94 80V66c0-5 3-8 8-8h36c5 0 8 3 8 8v14Z"/><path stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="#c9a676" d="M54 80v-8c0-3 2-5 5-5h16c3 0 5 2 5 5v8Z"/><path stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="#33363a" d="M48 80h144c8 0 12 4 12 12v88c0 8-4 12-12 12H48c-8 0-12-4-12-12V92c0-8 4-12 12-12Z"/><path stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="#ebe7da" d="M48 80h144c8 0 12 4 12 12v14H36V92c0-8 4-12 12-12Z"/><rect fill="#566179" x="50" y="88" width="24" height="10" rx="2"/><circle stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="#ebe7da" cx="120" cy="146" r="40"/><circle stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="#566179" cx="120" cy="146" r="25"/><circle fill="#2b3140" cx="120" cy="146" r="12"/><path fill="none" stroke="#f3f1ea" stroke-width="7" stroke-linecap="round" d="M104 134c4-6 9-9 15-10"/></svg></span>인스타그램</a>
+    <a href="https://www.youtube.com/@kimujunji"><span class="mini" style="--r:5deg"><svg class="jit" viewBox="26 28 184 188" width="42" height="43" aria-hidden="true"><defs><clipPath id="kjbar"><path d="M48 104h144c6 0 9 3 9 9v15H39v-15c0-6 3-9 9-9Z"/></clipPath><clipPath id="kjarm"><rect x="39" y="74" width="164" height="26" rx="5"/></clipPath></defs><path stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="#33363a" d="M48 104h144c6 0 9 3 9 9v86c0 6-3 9-9 9H48c-6 0-9-3-9-9v-86c0-6 3-9 9-9Z"/><path fill="#ebe7da" d="M48 104h144c6 0 9 3 9 9v15H39v-15c0-6 3-9 9-9Z"/><g clip-path="url(#kjbar)"><path stroke="#141414" stroke-width="15" d="M60 136 44 96M98 136 82 96M136 136 120 96M174 136 158 96M212 136 196 96"/></g><path stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M48 104h144c6 0 9 3 9 9v15H39v-15c0-6 3-9 9-9Z"/><g transform="rotate(-14 44 100)"><rect fill="#ebe7da" x="39" y="74" width="164" height="26" rx="5"/><g clip-path="url(#kjarm)"><path stroke="#141414" stroke-width="15" d="M52 108l16-42M90 108l16-42M128 108l16-42M166 108l16-42"/></g><rect stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" x="39" y="74" width="164" height="26" rx="5"/></g><path fill="none" stroke="#ebe7da" stroke-width="9" stroke-linecap="round" d="M62 158h116M62 184h66"/></svg></span>유튜브</a>
   </p>
   <p class="sample" id="sample" hidden><mark>지금은 예시예요.</mark> 브랜드와 가격, 영상 제목은 자리만 잡아 둔 값이고, 첫 영상을 올릴 때 실제 정보로 바꿉니다.</p>
 </header>
